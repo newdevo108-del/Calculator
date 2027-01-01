@@ -1,0 +1,6 @@
+{
+  "name": "CalcFlow",
+  "description": "Fast, modern standard and scientific calculator with live preview, history, GST, and unit converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

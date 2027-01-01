@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">CalcFlow</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_converter">Converter</string>
+    <string name="cd_history">Open calculation history</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_toggle_scientific">Toggle scientific panel</string>
+    <string name="cd_swap_units">Swap units</string>
+    <string name="cd_delete_history_item">Delete history item</string>
+    <string name="cd_close_sheet">Close</string>
+
+    <!-- Calculator -->
+    <string name="label_deg">DEG</string>
+    <string name="label_rad">RAD</string>
+    <string name="label_scientific">Scientific</string>
+    <string name="label_standard">Standard</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="err_invalid_expression">Invalid expression</string>
+    <string name="err_division_by_zero">Cannot divide by zero</string>
+    <string name="err_math_domain">Math error</string>
+
+    <!-- History -->
+    <string name="title_history">History</string>
+    <string name="action_clear_all">Clear</string>
+    <string name="empty_history_title">No calculations yet</string>
+    <string name="empty_history_subtitle">Tap = on any equation to save it here with a timestamp.</string>
+    <string name="dialog_clear_history_title">Clear all history?</string>
+    <string name="dialog_clear_history_body">This will permanently remove all saved calculations from this device.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear History</string>
+    <string name="hint_tap_to_reuse">Tap equation or result chip to reuse</string>
+    <string name="label_today">Today</string>
+    <string name="label_yesterday">Yesterday</string>
+
+    <!-- Converter -->
+    <string name="tab_gst">GST</string>
+    <string name="tab_length">Length</string>
+    <string name="tab_weight">Weight</string>
+    <string name="label_gst_exclusive">Add GST (+)</string>
+    <string name="label_gst_inclusive">Remove GST (−)</string>
+    <string name="label_base_amount">Base Amount</string>
+    <string name="label_gst_amount">GST Amount</string>
+    <string name="label_cgst">CGST</string>
+    <string name="label_sgst">SGST</string>
+    <string name="label_total_amount">Total Amount</string>
+    <string name="label_enter_amount">Amount</string>
+    <string name="label_quick_gst_rates">Quick GST Rates</string>
+    <string name="label_from">From</string>
+    <string name="label_to">To</string>
+    <string name="label_all_conversions">All conversions</string>
+    <string name="action_use_in_calc">Use in Calculator</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings &amp; About</string>
+    <string name="label_appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="label_haptic_feedback">Haptic Feedback</string>
+    <string name="desc_haptic_feedback">Subtle vibration when tapping keys</string>
+    <string name="label_angle_unit">Angle Unit</string>
+    <string name="desc_angle_unit">Used for sin, cos, and tan</string>
+    <string name="label_privacy_policy">Privacy Policy</string>
+    <string name="desc_privacy_policy">View offline data &amp; privacy summary</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_body">CalcFlow operates completely offline on your device.\n\n• No personal data is collected, transmitted, or shared.\n• Calculation history and theme preferences are stored strictly locally on your device.\n• No ads, analytics trackers, or third-party SDKs are active.\n• Clearing app data or uninstalling removes all saved history permanently.\n\nContact: privacy@example.com\nPolicy URL: https://example.com/calcflow-privacy</string>
+    <string name="action_close">Close</string>
+    <string name="label_app_version">App Version</string>
+    <string name="label_storage_note">Local device storage only</string>
+    <string name="label_engine_note">Shunting-yard BODMAS/PEMDAS engine</string>
+</resources>
